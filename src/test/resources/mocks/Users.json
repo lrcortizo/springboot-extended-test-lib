@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Ana",
+    "birthDate": "1995-03-14",
+    "roles": [
+      "USER"
+    ]
+  },
+  {
+    "name": "Admin",
+    "birthDate": "1990-01-01",
+    "roles": [
+      "USER",
+      "ADMIN"
+    ]
+  }
+]
