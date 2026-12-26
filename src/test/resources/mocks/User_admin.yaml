@@ -1,0 +1,3 @@
+name: "Admin"
+birthDate: "1990-01-01"
+roles: [USER, ADMIN]
